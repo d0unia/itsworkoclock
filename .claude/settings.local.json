@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(rm:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(ls:*)",
+      "Bash(open:*)",
+      "Bash(mv:*)",
+      "Bash(codesign:*)",
+      "Bash(spctl:*)",
+      "Bash(xattr:*)",
+      "Bash(hdiutil detach:*)",
+      "Bash(pkill:*)"
+    ],
+    "deny": []
+  }
+}
